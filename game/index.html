@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="lullock" width="1280" height="800" aria-label="Lullock bedtime puzzle"></canvas>
+  <div id="caption" aria-live="polite"></div>
+  <button id="sound-toggle" type="button" aria-label="Toggle sound">sound: on</button>
+  <button id="again" type="button" hidden>begin again, gently</button>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
